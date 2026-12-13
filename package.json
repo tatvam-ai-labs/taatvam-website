@@ -40,5 +40,8 @@
   },
   "engines": {
     "node": "20.x"
+  },
+  "overrides": {
+    "websocket-driver": "^0.8.0"
   }
 }
